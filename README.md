@@ -3,10 +3,10 @@
 <img alt="Coding" src="./coding.gif" align="right" height="100" />
 
 
-- 👨🏻‍💻 Doing JavaScript for over 15 years&nbsp;
-- 💾 Born in the late 80’s, raised in the late 90’s and early 00’s&nbsp;
+- 👨🏻‍💻 Doing JavaScript for 16+ years&nbsp;
+- 💾 Born in the late 80's, raised in the late 90's and early 00's&nbsp;
 - 🌴 Working remotely from [Colima, México](https://goo.gl/maps/hVyXv3yBHxrHaF1Q8) (CST 🌎)&nbsp;
-- 📄 Have a look at [my Resume](https://github.com/eduarbo/resume) for more details about me&nbsp;
+- 🌐 Check out [eduarbo.com](https://eduarbo.com) for more about me&nbsp;
 
 
 ## 🛠 My current stack
