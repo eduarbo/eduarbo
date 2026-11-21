@@ -9,6 +9,11 @@
 - 🌐 Check out [eduarbo.com](https://eduarbo.com) for more about me&nbsp;
 
 
+## Products I'm building
+
+- [Flan Keyboard](https://flankbd.com/) is an open-source, low-profile wireless split keyboard. Explore the digital prototype in 3D and download the design files.
+- [Hefesto](https://hefesto.bot/) is a chat assistant for small businesses. It answers customer questions and books appointments, with orders, customers and inventory in one workspace. Private beta.
+
 ## 🛠 My current stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript--2F334D?style=social&logo=javascript&logoColor=ECD12A)
