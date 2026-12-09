@@ -1,11 +1,11 @@
-<h1><img alt="Pikachu waving" src="./pikachu-hi.gif" height="32"> Hi strange, I am <strong>Eduardo Ruiz Macias</strong></h1>
+<h1><img alt="Pikachu waving" src="./pikachu-hi.gif" height="32"> Hi stranger, I am <strong>Eduardo Ruiz Macias</strong></h1>
 
 <img alt="Coding" src="./coding.gif" align="right" height="100" />
 
 
 - 👨🏻‍💻 Doing JavaScript for 16+ years&nbsp;
 - 💾 Born in the late 80's, raised in the late 90's and early 00's&nbsp;
-- 🌴 Working remotely from [Colima, México](https://goo.gl/maps/hVyXv3yBHxrHaF1Q8) (CST 🌎)&nbsp;
+- 🌴 Working remotely from [Colima, México](https://goo.gl/maps/hVyXv3yBHxrHaF1Q8) (UTC-6 🌎)&nbsp;
 - 🌐 Check out [eduarbo.com](https://eduarbo.com) for more about me&nbsp;
 
 
