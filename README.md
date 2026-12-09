@@ -9,10 +9,16 @@
 - 🌐 Check out [eduarbo.com](https://eduarbo.com) for more about me&nbsp;
 
 
+## Products I've shipped
+
+- [PEZDEX](https://pezdex.com/) is a fish species catalog and gamified catch log with points, achievements, and leaderboards. I built and launched it end to end.
+- NUM//CRUNCH is a number puzzle game I built and launched for iOS and Android with React Native and Expo. Get it on the [App Store](https://apps.apple.com/app/id6760994200) or [Google Play](https://play.google.com/store/apps/details?id=com.eduarbo.numcrunch).
+
 ## Products I'm building
 
 - [Flan Keyboard](https://flankbd.com/) is an open-source, low-profile wireless split keyboard. Explore the digital prototype in 3D and download the design files.
 - [Hefesto](https://hefesto.bot/) is a chat assistant for small businesses. It answers customer questions and books appointments, with orders, customers and inventory in one workspace. Private beta.
+- [Brottes](https://brottes.com/) is an agricultural management platform: growers map their fields and sensor nodes, compare crop readings over time, and keep records with their team.
 
 ## 🛠 My current stack
 
