@@ -18,6 +18,7 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript--2F334D?style=social&logo=javascript&logoColor=ECD12A)
 ![React](https://img.shields.io/badge/React--2F334D?style=social&logo=react&logoColor=5AD0F1)
+![React Native](https://img.shields.io/badge/React%20Native--2F334D?style=social&logo=react&logoColor=5AD0F1)
 ![Redux](https://img.shields.io/badge/Redux--2F334D?style=social&logo=redux&logoColor=%23593d88)
 ![Node.js](https://img.shields.io/badge/Node.js--2F334D?style=social&logo=node.js&logoColor=6DA55F)
 ![Express](https://img.shields.io/badge/Express--2F334D?style=social&logo=express&logoColor=%23404d59)
