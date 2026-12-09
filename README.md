@@ -17,7 +17,7 @@
 ## Products I'm building
 
 - [Flan Keyboard](https://flankbd.com/) is an open-source, low-profile wireless split keyboard. Explore the digital prototype in 3D and download the design files.
-- [Hefesto](https://hefesto.bot/) is a chat assistant for small businesses. It answers customer questions and books appointments, with orders, customers and inventory in one workspace. Private beta.
+- [Hefesto](https://hefesto.bot/) is a chat assistant for small businesses on WhatsApp and Telegram. It answers customer questions and books appointments in English or Spanish, with orders, customers and inventory in one workspace. Private beta.
 - [Brottes](https://brottes.com/) is an agricultural management platform: growers map their fields and sensor nodes, compare crop readings over time, and keep records with their team.
 
 ## 🛠 My current stack
